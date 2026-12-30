@@ -9,9 +9,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
+
+      - name: Extract project ZIP
+        run: unzip -o PurpleAimOverlay-GitHub-Build.zip -d .
 
       - uses: actions/setup-java@v4
         with:
